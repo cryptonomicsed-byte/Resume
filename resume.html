@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Justin Albino — Resume & Cover Letter</title>
+<meta name="description" content="Resume and cover letter for Justin Albino — Cook and Line Lead with 27 years of kitchen experience, Kissimmee, FL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Justin Albino","jobTitle":"Cook / Line Lead","email":"mailto:swibe.techgnosis@gmail.com","telephone":"+1-920-242-7791","address":{"@type":"PostalAddress","streetAddress":"1613 Columbia Arms Cir, Unit 144","addressLocality":"Kissimmee","addressRegion":"FL","postalCode":"34741","addressCountry":"US"},"url":"https://www.linkedin.com/in/binoelgua","sameAs":["https://www.linkedin.com/in/binoelgua"]}
+</script>
+<style>
+:root{
+  --bg:#f6f3ef; --surface:#ffffff; --surface2:#fdfaf6; --ink:#1a1714; --muted:#6b6259; --line:#e7ddd2;
+  --accent:#c2410c; --accent2:#9a3412; --accent-soft:#fff1e6; --chip:#f1e9df; --gold:#b45309;
+  --radius:18px; --shadow:0 10px 30px rgba(26,23,20,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#141110; --surface:#1e1a17; --surface2:#221d19; --ink:#f3ede6; --muted:#b8aca0; --line:#332b25; --accent:#fb923c; --accent2:#fdba74; --accent-soft:#2d1e12; --chip:#2a231e; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+a{color:var(--accent2);text-decoration:none} a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;min-height:44px}
+.wrap{max-width:1020px;margin:0 auto;padding:20px 18px 56px}
+@media(min-width:760px){.wrap{padding:28px 28px 64px}}
+
+/* Header */
+.hero{background:var(--ink);color:#fff;border-radius:24px;padding:28px 24px 22px;position:relative;overflow:hidden}
+@media(prefers-color-scheme: dark){.hero{background:#0f0d0b;border:1px solid var(--line)}}
+.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(251,146,60,.35),transparent 65%)}
+.hero-top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;position:relative;z-index:1}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fdba74;margin:0 0 8px}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(42px,7vw,64px);line-height:.95;margin:0;letter-spacing:-.01em}
+.role{font-size:clamp(16px,2.4vw,20px);font-weight:600;margin:10px 0 0;color:#e7ddd2;max-width:560px}
+.role b{color:#fff}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.badge{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;padding:7px 10px;border-radius:999px}
+.contact{display:flex;flex-direction:column;gap:8px;min-width:0;width:100%;max-width:340px}
+@media(max-width:700px){.contact{max-width:none}}
+.contact a,.contact span{display:flex;align-items:center;gap:9px;color:#fff;font-size:14px;font-weight:600;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:10px 12px;border-radius:12px;min-height:44px;min-width:0;overflow:hidden}
+.contact a>span:last-child,.contact span>span:last-child{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.contact a:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.contact small{display:block;font-weight:500;color:#cbbfb2;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* Controls */
+.controls{position:sticky;top:10px;z-index:20;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--surface) 92%, transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:10px;margin:14px 0;box-shadow:var(--shadow)}
+.tabs{display:flex;background:var(--chip);border-radius:999px;padding:4px;gap:4px}
+.tab{border:0;background:transparent;padding:9px 16px;border-radius:999px;font-weight:700;font-size:14px;color:var(--muted)}
+.tab[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 14px;border-radius:999px;font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:7px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{filter:brightness(.98)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.stat-num{font-family:"DM Serif Display",serif;font-size:36px;line-height:1;color:var(--accent)}
+.stat-label{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.stat p{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+
+/* Cards / sections */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:12px 0;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+h2{font-size:13px;letter-spacing:.13em;text-transform:uppercase;margin:0 0 14px;color:var(--accent);display:flex;align-items:center;gap:10px}
+h2::after{content:"";height:1px;background:var(--line);flex:1}
+.summary{font-size:16.5px;line-height:1.65;margin:0}
+.summary strong{color:var(--ink)}
+
+/* Timeline */
+.timeline{position:relative;margin-left:8px;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.progress{position:absolute;left:6px;top:6px;width:2px;background:var(--accent);height:0;transition:height .3s linear}
+.job{position:relative;padding:0 0 22px}
+.job:last-child{padding-bottom:2px}
+.dot{position:absolute;left:-28px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--accent);z-index:1}
+.job-head{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:baseline}
+.job-title{font-size:18px;font-weight:800;line-height:1.2}
+.job-co{font-weight:700;color:var(--accent2)}
+.job-meta{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted);white-space:nowrap;background:var(--chip);padding:5px 8px;border-radius:999px}
+.job-loc{font-size:13.5px;color:var(--muted);margin:2px 0 8px}
+.job ul{margin:0;padding-left:18px;color:color-mix(in srgb,var(--ink) 88%, var(--muted))}
+.job li{margin:4px 0}
+.current{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent2);border:1px solid color-mix(in srgb,var(--accent) 25%, transparent);padding:3px 7px;border-radius:999px;vertical-align:2px;margin-left:6px}
+
+/* Skills */
+.skills{display:grid;gap:14px}
+@media(min-width:700px){.skills{grid-template-columns:1fr 1fr}}
+.skill-box{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:16px}
+.skill-box h3{margin:0 0 10px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);padding:7px 10px;border-radius:999px}
+.meter{margin:12px 0}
+.meter-head{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.bar{height:8px;background:var(--chip);border-radius:999px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+
+/* Cover letter */
+.letter{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow);font-size:16px;line-height:1.75}
+@media(min-width:700px){.letter{padding:40px 44px}}
+.letter .date,.letter .addr{color:var(--muted);font-size:14px}
+.letter h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:28px;margin:18px 0 4px}
+.letter p{margin:0 0 14px}
+.sig{font-family:"DM Serif Display",serif;font-size:26px;margin-top:6px}
+.hidden{display:none!important}
+.note{font-size:13.5px;color:var(--muted);background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:12px}
+.grid2{display:grid;gap:12px}
+@media(min-width:760px){.grid2{grid-template-columns:1.35fr .65fr}}
+.footer{ text-align:center;color:var(--muted);font-size:13px;padding:18px 0 0}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .bar i{transition:none}
+  .progress{transition:none}
+}
+/* ATS / Print mode */
+body.ats .hero{background:#fff;color:#000;border:1px solid #ddd}
+body.ats .hero *{color:#000!important}
+body.ats .badge,body.ats .contact a,body.ats .contact span{background:#fff;border-color:#ddd}
+body.ats .controls .actions .btn.primary{display:none}
+body.ats .card,body.ats .stat{box-shadow:none}
+@media print{
+  .controls,.actions{display:none!important}
+  body{background:#fff}.wrap{max-width:none;padding:0}
+  .hero{border-radius:0}.card,.stat{break-inside:avoid;box-shadow:none}
+  .reveal{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HEADER -->
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <p class="eyebrow">Kissimmee, Florida • Available for kitchen leadership & cook roles</p>
+        <h1>Justin Albino</h1>
+        <p class="role"><b>Cook & Line Lead</b> — 27 years in kitchens, from line cook to line lead. Self-taught in AI systems & automation at entry level.</p>
+        <div class="badges">
+          <span class="badge">27 years kitchen experience</span>
+          <span class="badge">Scratch kitchen</span>
+          <span class="badge">Team training</span>
+          <span class="badge">FL + GA experience</span>
+        </div>
+      </div>
+      <nav class="contact" aria-label="Contact">
+        <a href="tel:+19202427791"><span>☎</span><span><small>Phone</small>(920) 242-7791</span></a>
+        <a href="mailto:swibe.techgnosis@gmail.com"><span>✉</span><span><small>Email</small>swibe.techgnosis@gmail.com</span></a>
+        <a href="https://www.linkedin.com/in/binoelgua" target="_blank" rel="noopener"><span>in</span><span><small>LinkedIn</small>linkedin.com/in/binoelgua</span></a>
+        <span><span>📍</span><span><small>Location</small>1613 Columbia Arms Cir, Unit 144, Kissimmee, FL 34741</span></span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTROLS -->
+  <div class="controls" role="toolbar" aria-label="Resume controls">
+    <div class="tabs" role="tablist" aria-label="View">
+      <button class="tab" role="tab" aria-selected="true" id="tab-resume" onclick="showView('resume')">Résumé</button>
+      <button class="tab" role="tab" aria-selected="false" id="tab-letter" onclick="showView('letter')">Cover Letter</button>
+    </div>
+    <div class="actions">
+      <button class="btn" onclick="toggleATS()" id="atsBtn">ATS / Plain view</button>
+      <button class="btn" onclick="downloadTxt()">↓ Download .txt</button>
+      <button class="btn primary" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
+    </div>
+  </div>
+
+  <!-- RESUME VIEW -->
+  <main id="view-resume">
+    <section class="stats" aria-label="At a glance">
+      <div class="stat reveal"><div class="stat-num"><span data-count="27">0</span></div><div class="stat-label">Years in kitchens</div><p>Started at 15, still on the line today.</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="7">0</span></div><div class="stat-label">Kitchen roles</div><p>Across Florida and Georgia.</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="4">0</span>+</div><div class="stat-label">Years at Twin Peaks</div><p>Red Hat — Line Lead, Columbus, GA — 2019–2023.</p></div>
+      <div class="stat reveal"><div class="stat-num"><span data-count="2">0</span></div><div class="stat-label">Cheddar's locations</div><p>Columbus, GA and Kissimmee, FL.</p></div>
+    </section>
+
+    <section class="card reveal">
+      <h2>Professional Summary</h2>
+      <p class="summary">Cook and Line Lead with <strong>27 years of kitchen experience</strong> since age 15. Currently a Cook at Cheddar's Scratch Kitchen in Kissimmee, after two years at Cheddar's in Columbus, GA. Known for steady line work, clean stations, training new hires to full productivity, and holding standards during volume. Background includes line lead, kitchen supervisor, restaurant manager, and assistant manager roles — with experience in vendor relationships, inventory, food safety, and team leadership. Also self-taught in AI systems and automation (entry level, 2024–present), bringing a practical, systems-minded approach to kitchen operations.</p>
+    </section>
+
+    <div class="grid2">
+      <section class="card reveal" style="margin-top:0">
+        <h2>Experience</h2>
+        <div class="timeline" id="timeline">
+          <div class="progress" id="progress"></div>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Cook <span class="current">Current</span></div><span class="job-meta">2025 — Present</span></div>
+            <div class="job-co">Cheddar's Scratch Kitchen</div>
+            <p class="job-loc">875 W Osceola Pkwy, Kissimmee, FL 34741</p>
+            <ul>
+              <li>Cook in a scratch-kitchen environment — prep, line execution, and station consistency to spec.</li>
+              <li>Maintain food safety, cleanliness, and timing during peak service.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Cook</div><span class="job-meta">2023 — 2025</span></div>
+            <div class="job-co">Cheddar's Scratch Kitchen</div>
+            <p class="job-loc">5555 Whittlesey Blvd Unit 2, Columbus, GA 31909</p>
+            <ul>
+              <li>Cook — scratch prep and line work, holding quality and ticket times through busy shifts.</li>
+              <li>Supported training and station coverage as part of the kitchen team.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Line Lead (Red Hat)</div><span class="job-meta">2019 — 2023</span></div>
+            <div class="job-co">Twin Peaks</div>
+            <p class="job-loc">3116 Adams Farm Dr, Columbus, GA 31909</p>
+            <ul>
+              <li>Held the Red Hat title — Twin Peaks' Line Lead role — for over 4 years; led the line, coordinated stations, and kept service moving during volume.</li>
+              <li>Helped control food waste through inventory forecasting and disciplined prep.</li>
+              <li>Upheld food safety and compliance standards across the back of house.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Line Lead / Kitchen Supervisor</div><span class="job-meta">2014 — 2019</span></div>
+            <div class="job-co">Hooters</div>
+            <p class="job-loc">Kissimmee, FL</p>
+            <ul>
+              <li>Supervised kitchen operations and line staff; trained cooks on stations and standards.</li>
+              <li>Managed prep, line checks, and closing procedures.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Restaurant Manager</div><span class="job-meta">2010 — 2014</span></div>
+            <div class="job-co">Hardee's</div>
+            <p class="job-loc">Kissimmee, FL</p>
+            <ul>
+              <li>Managed daily restaurant operations, staffing, and guest service.</li>
+              <li>Responsible for food safety, cash handling, and shift leadership.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Assistant Manager</div><span class="job-meta">2008 — 2010</span></div>
+            <div class="job-co">Subway</div>
+            <p class="job-loc">Kissimmee, FL</p>
+            <ul>
+              <li>Trained 4 new hires to full productivity within two weeks; promoted 1 to lead.</li>
+              <li>Supported inventory, vendor orders, scheduling, and daily operations.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <span class="dot"></span>
+            <div class="job-head"><div class="job-title">Cook / Kitchen Lead</div><span class="job-meta">2001 — 2008</span></div>
+            <div class="job-co">Applebee's</div>
+            <p class="job-loc">Kissimmee, FL</p>
+            <ul>
+              <li>Cook and kitchen lead — foundation years building speed, consistency, and station discipline.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <div>
+        <section class="card reveal" style="margin-top:0">
+          <h2>Core Strengths</h2>
+          <div class="meter"><div class="meter-head"><span>Line execution & volume</span><span>Specialist</span></div><div class="bar"><i data-w="96%"></i></div></div>
+          <div class="meter"><div class="meter-head"><span>Scratch prep & consistency</span><span>Specialist</span></div><div class="bar"><i data-w="94%"></i></div></div>
+          <div class="meter"><div class="meter-head"><span>Training & team leadership</span><span>Advanced</span></div><div class="bar"><i data-w="90%"></i></div></div>
+          <div class="meter"><div class="meter-head"><span>Food safety & compliance</span><span>Advanced</span></div><div class="bar"><i data-w="92%"></i></div></div>
+          <div class="meter"><div class="meter-head"><span>AI / Automation (self-taught)</span><span>Entry level</span></div><div class="bar"><i data-w="38%"></i></div></div>
+          <p class="note" style="margin-top:16px">Bars animate on scroll and are a visual summary only — the ATS .txt download contains the same experience in plain, machine-readable text.</p>
+        </section>
+
+        <section class="card reveal">
+          <h2>Skills</h2>
+          <div class="skills">
+            <div class="skill-box"><h3>Kitchen Operations</h3><div class="chips"><span class="chip">Scratch cooking</span><span class="chip">Line stations</span><span class="chip">Prep & batching</span><span class="chip">Ticket timing</span><span class="chip">Inventory forecasting</span><span class="chip">Food waste control</span></div></div>
+            <div class="skill-box"><h3>Leadership</h3><div class="chips"><span class="chip">Training hires</span><span class="chip">Station coverage</span><span class="chip">Shift leadership</span><span class="chip">Team leadership</span></div></div>
+            <div class="skill-box"><h3>Operations</h3><div class="chips"><span class="chip">Food safety</span><span class="chip">Compliance</span><span class="chip">Vendor relationships</span><span class="chip">Vendor negotiation</span><span class="chip">Scheduling</span></div></div>
+            <div class="skill-box"><h3>Technology — Entry Level</h3><div class="chips"><span class="chip">AI systems & automation</span><span class="chip">Independent developer, 2024–present</span><span class="chip">Remote</span></div></div>
+          </div>
+        </section>
+
+        <section class="card reveal">
+          <h2>Also on file</h2>
+          <p style="margin:0 0 8px"><strong>Independent Developer — AI Systems & Automation</strong><br><span style="color:var(--muted)">Remote • 2024 — Present • Self-taught, entry level</span></p>
+          <p style="margin:0;color:var(--muted);font-size:14.5px">Building and learning AI-assisted workflows alongside full-time kitchen work. Listed separately so kitchen experience stays front and center.</p>
+          <div class="note">Future-proof format: this page uses semantic headings, structured data, and a one-click plain-text version — so it reads cleanly for a person, a phone, and an applicant tracking system.</div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- COVER LETTER VIEW -->
+  <main id="view-letter" class="hidden">
+    <article class="letter reveal in">
+      <p class="date">November 22, 2026</p>
+      <p class="addr">Justin Albino<br>Kissimmee, FL 34741<br>(920) 242-7791 • swibe.techgnosis@gmail.com<br>linkedin.com/in/binoelgua</p>
+      <h3>Dear Hiring Manager,</h3>
+      <p>I'm applying with 27 years in kitchens — I started at 15 and I'm still on the line today as a Cook at Cheddar's Scratch Kitchen in Kissimmee. Before that I spent two years at Cheddar's in Columbus, Georgia, and over four years as a Red Hat — Twin Peaks' title for Line Lead — in Columbus.</p>
+      <p>What I bring is steadiness under volume: clean stations, food to spec, tickets moving, and new people trained right. At Subway I trained 4 new hires to full productivity within two weeks and promoted 1 to lead. As a Line Lead (Red Hat) at Twin Peaks and Kitchen Supervisor at Hooters, and as a manager at Hardee's, I learned how a kitchen actually runs — prep, inventory forecasting to control waste, food safety and compliance, vendor relationships, and covering the line wherever it's needed.</p>
+      <p>I'm also self-taught in AI systems and automation at an entry level (2024–present). I don't lead with that — I lead with kitchen work — but it has made me more systematic about checklists, prep, and problem-solving, and I'm quick to learn new systems your team uses.</p>
+      <p>I'd welcome the chance to talk about how my experience fits your kitchen. I'm based in Kissimmee, reliable for opening, closing, and peak shifts, and ready to start contributing on day one.</p>
+      <p>Thank you for your time and consideration.</p>
+      <p style="margin-bottom:2px">Sincerely,</p>
+      <div class="sig">Justin Albino</div>
+      <p class="addr" style="margin-top:10px">Enclosed: Résumé — Cook, Cheddar's Scratch Kitchen (Kissimmee, 2025–present); Cook, Cheddar's Scratch Kitchen (Columbus, 2023–2025); Line Lead (Red Hat), Twin Peaks (2019–2023)</p>
+    </article>
+    <div class="note">Tip: Switch back to Résumé and use <b>ATS / Plain view</b> or <b>Download .txt</b> when a job portal asks for a copy-paste version. Print this page from your browser for a clean paper copy — controls hide automatically.</div>
+  </main>
+
+  <p class="footer">Justin Albino • Kissimmee, FL • (920) 242-7791 • swibe.techgnosis@gmail.com • References available on request</p>
+</div>
+
+<script>
+function showView(v){
+  var isResume = v==='resume';
+  document.getElementById('view-resume').classList.toggle('hidden', !isResume);
+  document.getElementById('view-letter').classList.toggle('hidden', isResume);
+  document.getElementById('tab-resume').setAttribute('aria-selected', isResume?'true':'false');
+  document.getElementById('tab-letter').setAttribute('aria-selected', isResume?'false':'true');
+  window.scrollTo({top:0,behavior:'smooth'});
+  requestAnimationFrame(observeReveals);
+}
+function toggleATS(){
+  document.body.classList.toggle('ats');
+  var on=document.body.classList.contains('ats');
+  document.getElementById('atsBtn').textContent = on ? '✓ ATS view on — tap to exit' : 'ATS / Plain view';
+}
+var plainText = [
+"JUSTIN ALBINO",
+"Cook / Line Lead — Kissimmee, FL",
+"Phone: (920) 242-7791 | Email: swibe.techgnosis@gmail.com | LinkedIn: https://www.linkedin.com/in/binoelgua",
+"",
+"SUMMARY",
+"Cook and Line Lead with 27 years of kitchen experience since age 15. Currently Cook at Cheddar's Scratch Kitchen, Kissimmee. Experience includes line lead, kitchen supervisor, restaurant manager and assistant manager roles, vendor relationships, inventory, food safety, and team training. Also self-taught in AI systems and automation, entry level, 2024-present.",
+"",
+"EXPERIENCE",
+"Cook — Cheddar's Scratch Kitchen, Kissimmee, FL (875 W Osceola Pkwy, 34741) — 2025-Present",
+"- Scratch-kitchen prep, line execution, station consistency, food safety and timing during peak service.",
+"",
+"Cook — Cheddar's Scratch Kitchen, Columbus, GA (5555 Whittlesey Blvd Unit 2, 31909) — 2023-2025",
+"- Scratch prep and line work; quality and ticket times; training support and station coverage.",
+"",
+"Line Lead (Red Hat) — Twin Peaks, Columbus, GA (3116 Adams Farm Dr, 31909) — 2019-2023",
+"- Red Hat (Line Lead) for over 4 years at Twin Peaks; led line and coordinated stations during volume.",
+"- Helped control food waste through inventory forecasting and disciplined prep.",
+"- Upheld food safety and compliance standards.",
+"",
+"Line Lead / Kitchen Supervisor — Hooters, Kissimmee, FL — 2014-2019",
+"Restaurant Manager — Hardee's, Kissimmee, FL — 2010-2014",
+"Assistant Manager — Subway, Kissimmee, FL — 2008-2010",
+"- Trained 4 new hires to full productivity within two weeks; promoted 1 to lead.",
+"Cook / Kitchen Lead — Applebee's, Kissimmee, FL — 2001-2008",
+"",
+"ADDITIONAL",
+"Independent Developer, AI Systems & Automation — Remote, 2024-Present (self-taught, entry level)",
+"",
+"SKILLS",
+"Scratch cooking, line stations, prep, ticket timing, inventory forecasting, food waste control, training, shift leadership, food safety, compliance, vendor relationships, vendor negotiation, scheduling"
+].join("\n");
+function downloadTxt(){
+  var blob=new Blob([plainText],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='Justin-Albino-Resume.txt'; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href)},800);
+}
+// Reveal + counters + bars + timeline progress
+var io;
+function animateCount(el){
+  if(el.dataset.done) return; el.dataset.done=1;
+  var target=+el.dataset.count, start=performance.now(), dur=900;
+  function tick(t){ var p=Math.min(1,(t-start)/dur); el.textContent=Math.round(target*(0.2+0.8*p)); if(p<1) requestAnimationFrame(tick); else el.textContent=target; }
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent=target; return; }
+  requestAnimationFrame(tick);
+}
+function observeReveals(){
+  var els=document.querySelectorAll('.reveal:not(.in)');
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+  if(io) io.disconnect();
+  io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        en.target.classList.add('in');
+        en.target.querySelectorAll('[data-count]').forEach(animateCount);
+        if(en.target.hasAttribute('data-count')) animateCount(en.target);
+        en.target.querySelectorAll('.bar i').forEach(function(b){ b.style.width=b.dataset.w; });
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:.15});
+  els.forEach(function(e){ io.observe(e); });
+  document.querySelectorAll('.stat').forEach(function(s){ io.observe(s); });
+  document.querySelectorAll('.card').forEach(function(s){ io.observe(s); });
+}
+function onScroll(){
+  var tl=document.getElementById('timeline'); if(!tl) return;
+  var r=tl.getBoundingClientRect(); var vh=window.innerHeight;
+  var total=r.height; var visible=Math.min(total, Math.max(0, vh*0.75 - r.top));
+  document.getElementById('progress').style.height=(visible/total*100)+'%';
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+document.addEventListener('DOMContentLoaded', function(){ observeReveals(); onScroll();
+  // also animate stats immediately if in view
+  document.querySelectorAll('[data-count]').forEach(function(el){ var r=el.getBoundingClientRect(); if(r.top<window.innerHeight) animateCount(el); });
+  document.querySelectorAll('.bar i').forEach(function(b){ var r=b.getBoundingClientRect(); if(r.top<window.innerHeight) b.style.width=b.dataset.w; });
+});
+</script>
+</body>
+</html>
